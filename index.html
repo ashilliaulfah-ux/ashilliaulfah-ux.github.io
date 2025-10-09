@@ -5,9 +5,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Personal Web</title>
+    
     <!-- Kode CSS dari Bootstrap -->
+    
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
 </head>
 
 <body>
@@ -174,37 +176,140 @@
                 </div>
             </div>
 <!-- Bagian Hubungi Saya -->
-    <div class="hubungi">
-      <h2>Hubungi Saya</h2>
-      <p>Jika Anda ingin bertanya lebih lanjut mengenai tips belajar html ,css dan javascript, silakan lihat kontak saya berikut:</p>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      color: #333;
+    }
 
-      <table>
-        <tr>
-          <th>Jenis Kontak</th>
-          <th>Informasi</th>
-          <th>Aksi</th>
-        </tr>
-        <tr>
-          <td>Email</td>
-          <td>sitiashilliaulfah@gmail.com </td>
-          <td><a href="mailto:contoh.email@gmail.com" class="btn-link">Kirim Email</a></td>
-        </tr>
-        <tr>
-          <td>WhatsApp</td>
-          <td>+62 822-2975-7029</td>
-          <td><a href="https://wa.me/6281234567890" target="_blank" class="btn-link">Chat WhatsApp</a></td>
-        </tr>
-        <tr>
-          <td>Instagram</td>
-          <td>@belajarhtmlcss</td>
-          <td><a href="https://instagram.com/wisata_jember" target="_blank" class="btn-link">Lihat IG</a></td>
-        </tr>
-      </table>
-    </div>
-  </article>
-<footer class="bg-light text-dark">
-       <div class="container text-center p-3">
-           <p class="mb-0">Dibuat oleh <b>siti ashillia ulfah</b></p>
-       </div>
-</footer>
+    .hubungi {
+      max-width: 800px;
+      margin: 60px auto;
+      background: #fff;
+      border-radius: 15px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+      padding: 40px;
+      text-align: center;
+      animation: fadeIn 1s ease;
+    }
+
+    .hubungi h2 {
+      font-size: 28px;
+      color: #764ba2;
+      margin-bottom: 15px;
+    }
+
+    .hubungi p {
+      color: #555;
+      margin-bottom: 25px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 15px;
+    }
+
+    th, td {
+      padding: 15px;
+      text-align: center;
+      border-bottom: 1px solid #eee;
+    }
+
+    th {
+      background-color: #f3f0ff;
+      color: #333;
+    }
+
+    td {
+      color: #555;
+    }
+
+    .btn-link {
+      background: linear-gradient(90deg, #667eea, #764ba2);
+      color: #fff;
+      border: none;
+      padding: 10px 18px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 14px;
+      transition: all 0.3s ease;
+      text-decoration: none;
+      display: inline-block;
+    }
+
+    .btn-link:hover {
+      background: linear-gradient(90deg, #5a67d8, #6b46c1);
+      transform: translateY(-2px);
+      box-shadow: 0 5px 15px rgba(118, 75, 162, 0.3);
+    }
+
+    footer {
+      text-align: center;
+      background: #f8f9fa;
+      padding: 15px 0;
+      color: #333;
+      margin-top: 60px;
+      border-top: 1px solid #ddd;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (max-width: 600px) {
+      table, th, td {
+        font-size: 14px;
+      }
+
+      .btn-link {
+        padding: 8px 14px;
+        font-size: 13px;
+      }
+    }
+  </style>
+   <!-- Bagian Hubungi Saya -->
+  <div class="hubungi">
+    <h2>Hubungi Saya</h2>
+    <p>Jika Anda ingin bertanya lebih lanjut mengenai tips belajar HTML, CSS, dan JavaScript, silakan lihat kontak saya berikut:</p>
+
+    <table>
+      <tr>
+        <th>Jenis Kontak</th>
+        <th>Informasi</th>
+        <th>Aksi</th>
+      </tr>
+      <tr>
+        <td>Email</td>
+        <td>sitiashilliaulfah@gmail.com</td>
+        <td>
+          <a href="mailto:sitiashilliaulfah@gmail.com" class="btn-link">📧 Kirim Email</a>
+        </td>
+      </tr>
+      <tr>
+        <td>WhatsApp</td>
+        <td>+62 822-2975-7029</td>
+        <td>
+          <a href="https://wa.me/6282229757029" target="_blank" class="btn-link">💬 Chat WhatsApp</a>
+        </td>
+      </tr>
+      <tr>
+        <td>Instagram</td>
+        <td>@zee.o0sily</td>
+        <td>
+          <a href="https://instagram.com/zee.o0sily" target="_blank" class="btn-link">📸 Lihat IG</a>
+        </td>
+      </tr>
+    </table>
+  </div>
+
+  <footer>
+    <p>Dibuat oleh <b>Siti Ashillia Ulfah</b></p>
+  </footer>
+
 </body>
+</html>
+
